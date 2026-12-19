@@ -766,7 +766,7 @@
   date-added	= {2020-03-26 10:35:04 -0700},
   date-modified	= {2020-11-16 21:04:47 -0800},
   keywords	= {software engineering},
-  myurl		= {http://homepages.inf.ed.ac.uk/s1467463/documents/icse20-main-1325.pdf},
+  arxivurl	= {https://arxiv.org/abs/2003.07914},
   note		= {{ACM} Distinguished Paper Award},
   title		= {Big Code != Big Vocabulary: Open-Vocabulary Models for
 		  Source Code},
@@ -1112,7 +1112,7 @@
   booktitle	= {International Conference on Machine Learning},
   date-added	= {2023-07-16 17:15:34 -0700},
   date-modified	= {2023-07-16 17:28:30 -0700},
-  keywords	= {programming languages, software engineering},
+  keywords	= {programming languages, software engineering, formal verification},
   month		= jun,
   tags		= {recent},
   title		= {Can Large Language Models Reason about Program
@@ -2515,4 +2515,26 @@
   year        = {2016},
   url         = {https://doi.org/10.1145/2905760.2905763},
   keywords    = {computer security}
+}
+
+@Misc{chaudhuri2026alphaproofcode,
+  author      = {Swarat Chaudhuri and Andrew Ferraiuolo and Anton Kovsharov and Tej Chajed and Sam Schlesinger and Karn Seth and Jonathan Katz and Charles Sutton and Pushmeet Kohli},
+  title       = {Formally Verifying {Signal}'s Security at the Machine-Code Level},
+  year        = {2026},
+  arxivurl    = {https://arxiv.org/abs/2612.26424},
+  arxivstring = {arXiv:2612.26424},
+  blogurl     = {https://deepmind.google/blog/introducing-alphaproof-code/},
+  codeurl     = {https://github.com/google-deepmind/code-verification},
+  keywords    = {formal verification, large language models},
+  abstract    = {Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.}
+}
+
+@Misc{bigsleep2024,
+  author       = {Miltos Allamanis and Martin Arjovsky and Charles Blundell and Lars Buesing and Mark Brand and Sergei Glazunov and Dominik Maier and Petros Maniatis and Guilherme Marinho and Henryk Michalewski and Koushik Sen and Charles Sutton and Vaibhav Tulsyan and Marco Vanotti and Theophane Weber and Dan Zheng},
+  title        = {From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code},
+  howpublished = {Google Project Zero blog},
+  month        = nov,
+  year         = {2024},
+  blogurl      = {https://projectzero.google/2024/10/from-naptime-to-big-sleep.html},
+  keywords     = {computer security, large language models},
 }

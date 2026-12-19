@@ -14,7 +14,7 @@ Replaces the old bibtool + bibout + Makefile pipeline. Same templates, same HTML
 Special BibTeX fields used (same as before):
   keywords   comma-separated topics for the by-topic page
   myurl      main link (falls back to url)
-  arxivurl, codeurl, dataurl, website, openreviewurl -> extra links
+  arxivurl, blogurl, codeurl, dataurl, website, openreviewurl -> extra links
   annote, webnote, arxivstring -> notes shown on the page
 """
 
@@ -109,7 +109,7 @@ def load_entries(path: Path) -> list[dict]:
             + ",\n".join(f"  {k} = {{{v}}}" for k, v in bib_fields)
             + "\n}\n"
         )
-        if not (e.get("myurl") or e.get("url") or e.get("arxivurl")):
+        if not (e.get("myurl") or e.get("url") or e.get("arxivurl") or e.get("blogurl")):
             print(f"warning: no URL for {e['key']}", file=sys.stderr)
         venue = {"article": "journal", "inproceedings": "booktitle", "incollection": "booktitle",
                  "techreport": "institution", "phdthesis": "school"}.get(e["type"])

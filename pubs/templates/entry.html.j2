@@ -1,7 +1,7 @@
 {#- One publication. Ported from v2/entry.rhtml. Variables: e (entry dict), no_js -#}
 {%- set url = e.myurl or e.url -%}
 {%- set has_arxiv = e.arxivurl and e.arxivurl.strip() -%}
-{%- set title_url = url or (e.arxivurl.strip() if has_arxiv else "") -%}
+{%- set title_url = url or (e.arxivurl.strip() if has_arxiv else (e.blogurl or "")) -%}
 <p>
 {% if e.type == "inproceedings" -%}
 <a href="{{ title_url }}"><b>{{ e.title }}</b></a>.&nbsp;{{ e.authors }}.
@@ -22,10 +22,10 @@
    Ph.D. Dissertation, {{ e.school }}, {{ e.year }}.
 {%- elif e.type == "techreport" -%}
 <a href="{{ title_url }}"><b>{{ e.title }}</b></a>.&nbsp;{{ e.authors }}.
-   {{ e.institution }} Technical Report, {{ e.number }}, {{ e.year }}.
+   {{ e.institution }} Technical Report{% if e.number %}, {{ e.number }}{% endif %}, {{ e.year }}.
 {%- elif e.type in ("unpublished", "misc") -%}
 <a href="{{ title_url }}"><b>{{ e.title }}</b></a>.&nbsp;{{ e.authors }}.
-{% if e.arxivstring %}<i>{{ e.arxivstring }}</i>. {% endif %}{{ e.year }}.
+{% if e.arxivstring %}<i>{{ e.arxivstring }}</i>. {% endif %}{% if e.howpublished %}<i>{{ e.howpublished }}</i>. {% endif %}{{ e.year }}.
 {%- else -%}
 ERROR! Can't display {{ e.type }} {{ e.key }}
 {%- endif %}
@@ -37,10 +37,11 @@ ERROR! Can't display {{ e.type }} {{ e.key }}
 {% endif %}
 <p>
    [
-{%- if url or has_arxiv %}
+{%- if url or has_arxiv or e.blogurl %}
   {% if url %}<a href="{{ url }}">.pdf</a>{% endif %}
   {%- if url and has_arxiv %} | {% endif %}
   {%- if has_arxiv %}<a href="{{ e.arxivurl }}">arXiv</a>{% endif %}
+  {%- if e.blogurl %}{% if url or has_arxiv %} | {% endif %}<a href="{{ e.blogurl }}">blog post</a>{% endif %}
 {%- else %}
      to appear
 {%- endif %}

@@ -1,0 +1,21 @@
+BODY {  
+    margin-left: 15%; 
+    margin-right: 15%
+}
+
+H2 {
+ margin-left: 0.25em;
+ margin-bottom: -0.2em
+}
+
+P {
+  margin-left: 1.25em
+}
+
+P.nav {
+ margin-left: 0em;
+ font-size: medium;
+ font-weight: bold
+}
+
+BLOCKQUOTE.P { margin-left: 0 }

@@ -1,0 +1,34 @@
+ h1 { margin-left: 0em;}
+ h2 { margin-left: 0.5em;}
+ hr { margin-left: -10%; margin-right: -10% }
+
+ ol li p { margin: 0em 2em 0em 0em; text-indent:-2em; }
+ p.abstract { margin: 1em 2em 3em 1em; font-size: 90%; text-indent:0em; }
+
+ ol { margin-left: 3.5em; padding-left: 0em; list-style: none; }
+ li { margin-left: 0em; margin-bottom: 3ex; }
+
+ ol.links { margin-left: 1em; padding-left: 0; display: inline; }
+ ol.links li {
+   margin-left: 0;
+   padding: 3px 10px;
+   border-left: 1px solid #000;
+   list-style: none;
+   display: inline;
+ }
+
+ ol.links li.first {
+  margin-left: 0;
+  border-left: none;
+  list-style: none;
+  display: inline;
+}
+
+p#coliophon { 
+ font-size: small; 
+ font-family: times serif;  
+ border-top: 2pt #9999ff solid; 
+ padding-top: 2em; 
+ padding-left: 10%;
+ padding-right: 10%;
+}

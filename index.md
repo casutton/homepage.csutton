@@ -1,162 +1,88 @@
 ---
-layout: default
+layout: home
 other_header_includes: egg.html
 no_container: true
 ---
-<div class="color-header">
 
-  <div class="container page-header">
+## Research
 
-    <div class="row" id="contact">
+I am a research scientist at [Google DeepMind](https://deepmind.google/), where I work as
+part of the Gemini team on large language models for code, computer security, and formal verification.
 
-      <div class="col-md-2">
-        <img class="photo" id="magic_photo" src="images/charles3.jpg" alt="Charles Sutton photo" onclick="do_switch()">
-      </div>
+Some highlights of my time at Google include:
 
-      <div class="col-md-10">
-        <h1>Charles Sutton <span class="tiny-link">(<a href="biosketch.html">Bio</a>)</span></h1>      
-      </div>
+* [AlphaProof Code](https://deepmind.google/blog/introducing-alphaproof-code/), an agentic framework
+  for formal verification that combines human expertise with AI agents. We used it to formally verify the
+  cryptographic code behind the Signal protocol, with Lean proofs that check the compiled
+  code down to the level of machine instructions. This was foreshadowed by our earlier work asking whether [large language models can reason about program invariants](https://openreview.net/forum?id=mXv2aVqUGG),
+  the logical properties at the heart of formal verification. 
 
-      <div class="col-md-4 contact-box">
-        Research Scientist, <a href="https://deepmind.com/">Google DeepMind</a><br/>
-        Honorary Fellow, School of Informatics<br/>
-        University of Edinburgh<br/>
-        Email: <a href="mailto:charles44944@gmail.com">charles44944@gmail.com</a><br/>
-      </div>
+* [Big Sleep](https://projectzero.google/2024/10/from-naptime-to-big-sleep.html), an AI agent for
+  finding security vulnerabilities, built in collaboration with Google Project Zero. Big Sleep found
+  the first publicly reported example of an AI agent discovering a previously unknown, exploitable
+  memory-safety bug in widely used real-world software (SQLite).
 
-      <div class="col-md-3 contact-box">
-        <b><a href="publications.html">Publications</a></b><br/>
-        <b><a href="advice/prospective-students.html">Prospective Students</a></b><br/>
-        <span id="hdrtiny">(<a href="http://www.theexclusive.org/2017/11/cs-rankings.html">A word about CS rankings</a>)</span><br/>
-        <b><a href="advice/">Advice for Researchers</a></b><br/>
-      </div>
+* Early work teaching language models to [show their work](https://arxiv.org/abs/2112.00114) by
+  writing out intermediate reasoning steps in a "scratchpad". This is similar to chain-of-thought
+  prompting, and a precursor of today's thinking models.
 
-      <div class="col-md-3 contact-box">
-        <b><a href="http://scholar.google.co.uk/citations?user=hYtGXD0AAAAJ&amp;hl=en">at Google Scholar</a></b><br/>
-        <b><a href="/#group">Research Group</a><br/></b>
-        <b><a href="http://www.theexclusive.org/">Blog</a></b>
-      </div>
+* Some of the first work on [program synthesis with large language models](https://arxiv.org/abs/2108.07732),
+  which showed that large language models can write short Python programs from natural language descriptions.
 
-    </div>
-  </div>
+Before joining Google in 2018, I spent eight wonderful years as
+a faculty member in the School of Informatics at the
+University of Edinburgh. I am no longer taking on students.
 
-<div class="container">
+## Research Group {#group}
 
-    <div class="row">
-      <div class="col-md-12">
+When I was at Edinburgh, my research group chose, for whatever reason, to go under the
+name [CUP: Charles's Uncertain People](https://web.archive.org/web/20260613154551/https://groups.inf.ed.ac.uk/cup/).
+A subgroup of CUP, called [MAST (Machine learning for the Analysis of Source code Text)](http://mast-group.github.io/),
+focused on machine learning for software engineering and programming languages.
+Our software in this area is available via the [MAST Github group](https://github.com/mast-group/).
 
-<h2>Research</h2>
+### Members of my research group
 
-<p>
-<i>Update Sept 2018</i>: I have now moved to Google and I am no longer taking on students at Edinburgh.
-</p><p>
-My research concerns a broad range of applications of probabilistic methods
-for machine learning, including software engineering, natural language processing,
-computer security, queueing theory, and sustainable energy.
-Although these applications are disparate, they are connected by
-an underlying statistical methodology in probabilistic modelling
-and techniques for approximate inference in graphical models.
-</p><p>
-My research strategy is based on the idea that sufficiently difficult applications
-motive the development of new methodology.  I aim to develop new machine learning
-methods based on this interplay of theory and practice.
-</p><p>
-I am part of a large   	  <a href="http://www.anc.ed.ac.uk/index.php?option=com_content&amp;task=view&amp;id=184&amp;Itemid=398">machine learning group</a> at Edinburgh.
-Here is some <a href="advice/prospective-students.html">information for prospective students</a> in the group.
-</p><p>
-My position is funded through <a href="http://www.sicsa.ac.uk/">the Scottish Informatics and Computer Science Alliance</a>.
-  </p>
+[Current and former members of my group](https://web.archive.org/web/20260613154551/https://groups.inf.ed.ac.uk/cup/) at the CUP group web site.
 
-<h2>Selected Publications</h2>
+## Previous Projects
 
-<p>
-Please see my  <b><a href="publications.html">full list of publications</a></b>,
-or my list of  <b><a href="publications-by-topic.html">publications, sorted by topic</a></b>.
-</p>
-<p>
-Here are a few highlights:
-</p>
+Some of my research projects from when I was at Edinburgh have dedicated pages.
 
-{% include top-cited.html %}
+- [Machine Learning for Computer Programs](http://mast-group.github.io/)
+  - [Naturalize:](https://web.archive.org/web/20261024001416/https://groups.inf.ed.ac.uk/naturalize/) Learning stylistic conventions around names in code
+  - [Suggesting accurate method and class names](https://web.archive.org/web/20261024010813/https://groups.inf.ed.ac.uk/cup/naturalize/) using neural network language models
+  - [Extreme source code summarization](https://web.archive.org/web/20261023234728/https://groups.inf.ed.ac.uk/cup/codeattention/) using deep learning
+  - Learn more at our [living literature review of ML for code](https://ml4code.github.io/).
+- [Mining interesting stuff:](https://web.archive.org/web/20260122163138/https://groups.inf.ed.ac.uk/cup/mist/) Probabilistic machine learning for data mining and understanding large data sets.
+- [IDEAL: Home energy advice using machine learning](http://www.energyoracle.org)
 
-<p>
-Finally, I have a collection of brief, tutorial-style <a href="notes/">research
-notes</a> (very old).
-</p>
+But not all of my research fits into one of these web sites. To get the whole story, read all of my papers!
 
+## Advisors, Mentors, Collaborators
 
-<h2 id="group">Research Group</h2>
+- My graduate advisor was [Andrew McCallum](http://www.cs.umass.edu/~mccallum) at the [University of Massachusetts Amherst](http://www.cs.umass.edu/).
+- I did a postdoc at the [University of California, Berkeley](http://www.cs.berkeley.edu/)
+  working with [Michael I. Jordan](http://www.cs.berkeley.edu/~jordan/). I also collaborated with [Dave Patterson](http://www.cs.berkeley.edu/~pattrsn/),
+  [Randy Katz](https://people.eecs.berkeley.edu/~randy/), [Armando Fox](http://www.cs.berkeley.edu/~fox/), and [Anthony Joseph](https://people.eecs.berkeley.edu/~adj/) in networking and systems.
+  I participated in the [RAD Lab](https://web.archive.org/web/20150113053151/http://radlab.cs.berkeley.edu/), which focused on issues in the design and
+  management of data center applications.
+- I worked as an intern at Microsoft Research with [Tom Minka](https://research.microsoft.com/~minka/).
+- Other collaborators include Earl Barr (UCL), Zoubin Ghahramani (Cambridge), Max Welling (University of Amsterdam), Chris Pal (Ecole Polytechnique de Montréal), Khashayar Rohanimanesh (UMass), Yanlei Diao (Ecole Polytechnique), Prashant Shenoy (UMass), Hanna Wallach (Microsoft Research), Peter Bodik (Microsoft Research), Rob Hall (TripAdvisor), Michael Sindelar (Uber).
 
-<p>When I was at Edinburgh, my research group chose, for whatever reason, to go under the
-name <a href="http://groups.inf.ed.ac.uk/cup">CUP: Charles's Uncertain People</a>.
-A subgroup of CUP, called <a href="http://mast-group.github.io/">MAST (Machine learning for the Analysis of Source code Text)</a>, focused
-on machine learning for software engineering and programming languages.
-Our software in this area is available via the <a href="https://github.com/mast-group/">MAST Github group</a>.</p>
+## Personal
 
-
-<h3>Members of my research group</h3>
-
-<p>
-<a href="http://groups.inf.ed.ac.uk/cup">Current and former members of my group</a>
-at the CUP group web site.
-</p>
-
-<h2>Projects</h2>
-
-  <p>Some of my research projects have dedicated pages.</p>
-
-  <ul>
-    <li><a href="http://mast-group.github.io/">Machine Learning for Computer Programs</a>
-       <ul>
-         <li><a href="http://groups.inf.ed.ac.uk/naturalize/">Naturalize:</a> Learning stylistic conventions around names in code</li>
-	 <li><a href="http://groups.inf.ed.ac.uk/cup/naturalize/">Suggesting accurate method and class names</a> using
-	 neural network language models</li>
-	 <li><a href="http://groups.inf.ed.ac.uk/cup/codeattention">Extreme source code summariation</a> using deep learning</li>
-   <li>Learn more at our <a href="https://ml4code.github.io/">living literature review
-   of ML for code</a>.</li>
-       </ul>
-     </li>
-     <li><a href="http://groups.inf.ed.ac.uk/cup/mist/">Mining interesting stuff:</a>
-     Probabilistic machine learning for data mining and understanding large data sets.</li>
-     <li><a href="http://www.energyoracle.org">IDEAL: Home energy advice using machine learning</a></li>
-    </ul>
-  <p>But not all of my research fits into one of these web sites. To get the whole story, read all of my papers!</p>
-
-
-<h2>Advisors, Mentors, Collaborators</h2>
-
-<ul>
-	<li>My graduate advisor was <a href="http://www.cs.umass.edu/~mccallum">Andrew McCallum</a> at the <a href="http://www.cs.umass.edu/">University of Massachusetts Amherst</a>.</li>     
-	<li> I did a postdoc at the
-<a href="http://www.cs.berkeley.edu/">University of California, Berkeley</a>
-working with  <a href="http://www.cs.berkeley.edu/~jordan/">Michael I. Jordan</a>. I also collaborated with <a href="http://www.cs.berkeley.edu/~pattrsn/">Dave Patterson</a>,
-		<a href="http://bnrg.eecs.berkeley.edu/~randy/">Randy Katz</a>, <a href="http://www.cs.berkeley.edu/~fox/">Armando Fox</a>, and <a href="http://bnrg.cs.berkeley.edu/~adj/">Anthony Joseph</a> in networking and systems.
-I participated in the <a href="http://radlab.cs.berkeley.edu/">RAD Lab</a>, which focused on issues in the design and
-management of data center applications.</li>
-	<li>I worked as a intern at Microsoft Research with <a href="https://research.microsoft.com/~minka/">Tom Minka</a>.</li>
-	<li>Other collaborators include Earl Barr (UCL), Zoubin Ghahramani (Cambridge), Max Welling (University of Amsterdam), Chris Pal (Ecole Polytechnique de Montréal), Khashayar Rohanimanesh (UMass), Yanlei Diao (Ecole Polytechnique), Prashant Shenoy (UMass), Hanna Wallach (Microsoft Research), Peter Bodik (Microsoft Research), Rob Hall (TripAdvisor), Michael Sindelar (Uber).</li>
-</ul>
-
-<h2>Personal</h2>
-
-<p>
 Hobbies: I play traditional music on fiddle and mandolin. I live with cats. I've played a few computer games,
 mostly adventure games and RPGs. I play Go (圍棋, 囲碁, 바둑).
 If you would like to know where to play Go in person, try
-<a href="http://www.usgo.org/">the American Go Association</a>
-or <a href="https://www.britgo.org">the British Go Association</a>.
+[the American Go Association](http://www.usgo.org/)
+or [the British Go Association](https://www.britgo.org).
 I enjoy cooking.
-</p>
-<p>
-When I was in university, I was a bit sillier than I am now, so I
-created a <a href="http://al.oysi.us/">silly web site called al.oysi.us</a>.
-The URL is easy to remember, because as I'm sure you're aware, Aloysius is my middle name.
-Warning: May not suitable for the silliness-challenged.
-</p>
-<p id="egg">
-	Does this page seem a bit boring?  That's because you haven't cracked the Easter egg yet.
-</p>
 
-</div>
-</div>
-</div>
+When I was in university, I was a bit sillier than I am now, so I
+created a [silly web site called al.oysi.us](http://al.oysi.us/).
+The URL is easy to remember, because as I'm sure you're aware, Aloysius is my middle name.
+Warning: May not be suitable for the silliness-challenged.
+
+Does this page seem a bit boring?  That's because you haven't cracked the Easter egg yet.
+{: #egg}

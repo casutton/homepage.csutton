@@ -1,0 +1,122 @@
+---
+layout: null
+pagedesc: "Dress Up Charles!"
+---
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+
+<HEAD>
+<TITLE>Dress Up Charles Sutton!</TITLE>
+<LINK REL="stylesheet" HREF="../css/standard.css" TYPE="text/css" />
+<LINK REL="top" HREF="./" title="Home page for Charles Sutton" />
+<script type="text/javascript" src="jquery-1.7.min.js"></script>
+<script type="text/javascript" src="dress-up.js"></script>
+
+<STYLE type="text/css">
+p.note { font-size: smaller; }
+div#main { margin: 0px auto; width:550px; }
+p#title { margin: 0px auto; width:452px; }
+table {  border-spacing: 5px; }
+td { padding: 5px; }
+.c2 { text-align: center; width: 150px; }  
+.c3 { text-align: center; width: 150px; }
+.imgchoice { height: 100px; }
+td.chooser { background-color: #FFFFCC; height: 125px; }
+canvas#drawer { display: none; }
+</STYLE> 
+</HEAD>
+
+<BODY>
+
+
+            {% include aloysius/navbar.html up=".." %}
+
+<DIV ID="text">
+<P>
+Charles has an incredibly inflated sense of
+self-importance.  He is also a bad dresser.  And several people
+have told him, "I bet I wouldn't recognize you with
+short hair."  So, Charles decided that other people might
+ actually want the chance to . . .
+</P>
+<div id="main">
+<P id="title"> <IMG ID="title" SRC="images/title.gif" ALT="Dress Up Charles!" /></P>
+
+<table>
+<tr>
+ <td rowspan="3">
+   <img id="doll" src="images/base.gif">
+   <canvas id="drawer" width="141" height="205">  
+   </canvas>
+ </td>
+ <td class="r1 c2 chooser">
+   <div id="hair">
+     <div class="imgchoice">
+      <img src="images/hair1.gif">
+     </div>
+     <input type="button" class="prev" value="Prev">
+     <input type="button" class="next" value="Next">
+  </div>
+ </td>
+ <td class="r1 c2 chooser">
+   <div id="beard">
+     <div class="imgchoice">
+       <img src="images/beard1.gif">
+     </div>
+     <input type="button" class="prev" value="Prev">
+     <input type="button" class="next" value="Next">
+   </div>
+ </td>
+</tr>
+
+<tr>
+   <td class="r1 c2 chooser">
+   <div id="shirt">
+     <div class="imgchoice">
+       <img src="images/shirt1.gif">
+     </div>
+     <input type="button" class="prev" value="Prev">
+     <input type="button" class="next" value="Next">
+   </div>
+ </td>
+ <td class="r1 c2 chooser">
+   <div id="pants">
+   <div class="imgchoice">
+     <img src="images/pants1.gif">
+   </div>
+     <input type="button" class="prev" value="Prev">
+     <input type="button" class="next" value="Next">
+   </div>
+ </td>
+</tr> 
+<tr>
+   <td class="r1 c2 chooser">
+   <div id="shoes">
+   <div class="imgchoice">
+     <img src="images/shoe1.gif">
+     </div>
+     <input type="button" class="prev" value="Prev">
+     <input type="button" class="next" value="Next">
+   </div>
+ </td>
+ <td class="r1 c2 r1c2">
+   <div id="dummy">
+     <img src="images/dummy.gif">
+   </div>
+   <input type="button" id="random" value="Random">
+  
+ </td>
+</trx> 
+</table>
+
+<P>
+If you like this page, you may wish to find out more
+about <A HREF="../hair.html"><B>Charles's hair</B></A>.
+</P>
+
+{% include aloysius/bottom-nav.html up=".." %}
+
+</DIV>
+</BODY>
+</HTML>

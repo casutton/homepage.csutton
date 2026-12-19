@@ -1,0 +1,72 @@
+<HTML>
+<HEAD>
+<TITLE>Casbah: Charles Sutton's Octi Program</TITLE>
+<!--
+    Charles Sutton's Home Page
+    Last modified: 31 October 2001
+
+    I'm not going to be so pretentious as to put a little
+     copyright thing on this, but please don't do anything
+     mean with my creation. You know the kind of things I'm
+     talking about.
+    By the way, if you're reading this comment, you're really nerdy.
+
+    Then again, I wrote it, and that makes me worse.
+-->
+<META NAME="description" CONTENT="About Casbah, Charles Sutton's program
+that plays Octi.">
+<LINK rel=stylesheet type="text/css" href="octi.css">
+</HEAD>
+
+<BODY BGCOLOR="#FFFFFF" FGCOLOR="#000000" LINK="#CC0000" VLINK="#330033" ALINK="#003399">
+<h1>Casbah 0.1</h1>
+<p>Casbah 0.1 was the winner of the first annual computer Octi competition,
+held at Yale in October 2000.&nbsp; It uses the standard game playing technique
+of alpha-beta search, with the innovation that the static evaluation function is
+exceptionally poor.&nbsp; It plays the full game, the fast game, and the kids'
+game.&nbsp; In general, it will be okay in highly tactical situations, such as <a href="http://clubs.yahoo.com/clubs/octiclub">Octi
+problems</a>, but it does not use formations or stacking, which severely hampers
+it against human players.</p>
+<p>The source code for the program is available for download.&nbsp; This version
+is slightly improved from the version that played at Yale, but not as unstable
+as my current development version. All of the files are available <a href="octi-chuck.tar.gz">as
+a tarball</a>.&nbsp; To run the player &lt;gasp!&gt;, unpack them in some
+directory and load octi-load.lisp into your favorite Lisp.&nbsp; Then the main
+form to evaluate is</p>
+<pre>(octi-tourney &lt;comp-plays&gt;)</pre>
+<p>where &lt;comp-plays&gt; is either <!--webbot bot="HTMLMarkup" startspan --><tt>red</tt><!--webbot
+bot="HTMLMarkup" endspan -->
+or <!--webbot bot="HTMLMarkup" startspan --><tt>blue</tt><!--webbot
+bot="HTMLMarkup" endspan -->
+.&nbsp; Red goes first.</p>
+<p>I've only run this under Franz Allegro 6.0 and LispWorks 4.1.&nbsp; For those
+systems, you can use the implementation-dependent project files.&nbsp; If you'd
+rather peruse the files individually, then here they are:&nbsp;</p>
+<ul>
+  <li><a href="octi-bias-space.lisp">octi-bias-space.lisp</a> -- Code for
+    evaluation functions based on linear combinations of features</li>
+  <li><a href="octi-load.lisp">octi-load.lisp</a> -- Loads the rest of the
+    source files</li>
+  <li><a href="octi-notation.lisp">octi-notation.lisp</a> -- Reads and writes
+    moves in Octi notation.</li>
+  <li><a href="octi-strategies.lisp">octi-strategies.lisp</a> -- Code for
+    alpha-beta search.&nbsp; Contains some features for use in the evaluation
+    function.</li>
+  <li><a href="octi-system.lisp">octi-system.lisp</a> -- LispWorks defsystem</li>
+  <li>
+    <p align="left"><a href="octi-test-cases.lisp">octi-test-cases.lisp</a> --
+    Test cases for Octi.</li>
+  <li><a href="octi-translations.lisp">octi-translations.lisp</a> -- Logical
+    pathname translations for octi.</li>
+  <li><a href="octi-utilities.lisp">octi-utilities.lisp</a> -- Random utility
+    functions</li>
+  <li><a href="octi.lisp">octi.lisp</a> -- Piece and board representations, move
+    validator, legal move generator, etc.</li>
+  <li><a href="octi.lpr">octi.lpr</a> -- Allegro project file</li>
+  <li><a href="tcp.lisp">tcp.lisp</a> -- Portable tcp/ip functions</li>
+</ul>
+<hr>
+<address>
+  By <a href="~/front.html">Charles Sutton</a>.&nbsp; Last Modified 8 May 2001.
+</address>
+</body></html>

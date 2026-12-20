@@ -5,8 +5,6 @@ layout: default
 # Advice for Researchers
 
 This page collects advice for current PhD students and researchers.
-Instead, if you are interested in joining my group, please see this
-[advice for prospective students](/advice/prospective-students.html).
 
 I've always enjoyed reading web pages about advice for graduate students.
 I think that, subsconsciously, I hope that if I read enough advice from other people,
